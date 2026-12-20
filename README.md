@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Jyothi Sri</h1>
+<h1 align="center">Hi 👋, I'm  Purna Jyothi Sri</h1>
 <h3 align="center">💻 Aspiring Web Developer | Learning Git & GitHub</h3>
 
 ---
